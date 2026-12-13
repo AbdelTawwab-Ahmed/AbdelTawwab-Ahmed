@@ -2,7 +2,7 @@
 
 # 👋🏻 Hi, I'm Abdeltawwab Ahmed
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=300&color=007C91&center=true&vCenter=true&width=900&lines=AI+Engineer;GenAI+%7C+LLMs+%7C+RAG;Agentic+AI+%7C+LangChain+%7C+LangGraph)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=300&color=007C91&center=true&vCenter=true&width=900&lines=AI+%26+Automation+Engineer;GenAI+%7C+LLMs+%7C+RAG;Automation+Workflows;Agentic+AI+%7C+LangChain+%7C+LangGraph+%7C+n8n)](https://git.io/typing-svg)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 I'm an **AI Engineer** focused on building practical AI systems using **LLMs, RAG, and Agentic AI**.
 
-I work with tools like **LangChain, LangGraph, CrewAI, and modern LLM APIs** to build intelligent applications, multi-step agents, and production-oriented AI workflows.
+I work with tools like **LangChain, LangGraph, N8N, CrewAI, MCP, and modern LLM APIs** to build intelligent applications, multi-step agents, and production-oriented AI workflows.
 
 I'm particularly interested in turning LLM capabilities into **reliable, useful, and deployable AI products**.
 
